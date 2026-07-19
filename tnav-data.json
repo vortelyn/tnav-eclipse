@@ -1,0 +1,7263 @@
+{
+"RUNSPEC": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "运行规范段：维数、相态、单位制、各类维度上限"
+},
+"GRID": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "网格段：几何、孔隙度、渗透率、净毛比等静态属性"
+},
+"EDIT": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "编辑段：直接修改孔隙体积、传导率等网格量"
+},
+"PROPS": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "物性段：PVT、岩石压缩性、相渗、毛管压力"
+},
+"REGIONS": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "区域段：SATNUM/PVTNUM/EQLNUM/FIPNUM 等分区数组"
+},
+"SOLUTION": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "初始化段：平衡或直接给定初始压力/饱和度"
+},
+"SUMMARY": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "汇总段：声明要输出到 RSM/UNSMRY 的曲线"
+},
+"SCHEDULE": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "生产段：井、注采控制、时间推进"
+},
+"OPTIMIZE": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": ""
+},
+"END": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": "文件结束"
+},
+"ENDINPUT": {
+"label": "段标题",
+"scope": "keyword.control.section.tnav",
+"desc": ""
+},
+"DIMENS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "网格维数：NX NY NZ /",
+"snip": "DIMENS\n  ${1:NX} ${2:NY} ${3:NZ} /"
+},
+"SPECGRID": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "角点网格维数：NX NY NZ NUMRES 坐标类型 /"
+},
+"COORD": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词用于用于指定导向线,平行其将位于单元格垂直面"
+},
+"ZCORN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "该关键词用于指定每个网格块所有8个顶点的深度"
+},
+"DX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "X 方向网格尺寸(每格一个值)，可用 n* 重复，以 / 结束"
+},
+"DY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "Y 方向网格尺寸，每格一个值，以 / 结束"
+},
+"DZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "Z 方向网格厚度，每格一个值，以 / 结束"
+},
+"DXV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DYV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "用于指定Y方向上所有单元格的大小,如果所有单元格具有相同的j坐标在Y方向上有相同大小(METRIC:m,FIELD:ft,LAB:cm)"
+},
+"DZV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DTHETA": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"TOPS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "网格顶面深度(m)，通常给顶层，以 / 结束"
+},
+"PORO": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "孔隙度(小数)，每格一个值，以 / 结束"
+},
+"PERMX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "X 方向渗透率(mD)，每格一个值，以 / 结束"
+},
+"PERMY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "Y 方向渗透率(mD)，每格一个值，以 / 结束"
+},
+"PERMZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "Z 方向渗透率(mD)，每格一个值，以 / 结束"
+},
+"PERMR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PERMTHT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"NTG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "净毛比(小数)，每格一个值，以 / 结束"
+},
+"ACTNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "有效网格标志：1 有效 0 无效，以 / 结束"
+},
+"MULTX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "X 方向传导率乘子，以 / 结束"
+},
+"MULTY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "Y 方向传导率乘子，以 / 结束"
+},
+"MULTZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "Z 方向传导率乘子，以 / 结束"
+},
+"MULTPV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "孔隙体积乘子，以 / 结束"
+},
+"MINPV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "用于具有小于指定的孔隙体积(METRIC:rm3,FIELD:rb,LAB:rcc)的单元格转换为非激活状态"
+},
+"MINPVV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PINCH": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词在尖灭下切除非激活层的情况下指定用于调节通过非活动单元格创建非相邻连接的参数"
+},
+"NNC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "◦在关键词的同一行:1.MULT[可选参数](将数值视为传导数值)"
+},
+"FAULTS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "断层定义：名 I1 I2 J1 J2 K1 K2 面(X/Y/Z) /"
+},
+"MULTFLT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "断层传导率乘子：断层名 乘子 /"
+},
+"MULTNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "在此,对于每个格网单元格输入等于该单元格所属使用乘数区域号的数字"
+},
+"MULTREGT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "定的区域号相等和为正值,则此区域内在指定的方向上传导值以及任何其他区域连接的传导值将乘以此值"
+},
+"BOX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "限定后续作用区域：I1 I2 J1 J2 K1 K2 /",
+"snip": "BOX\n  ${1:I1} ${2:I2} ${3:J1} ${4:J2} ${5:K1} ${6:K2} /"
+},
+"ENDBOX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "结束 BOX 区域限定"
+},
+"EQUALS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "给数组赋常数：关键字 值 [I1 I2 J1 J2 K1 K2] /，段以 / 结束",
+"snip": "EQUALS\n  ${1:PERMX} ${2:value} ${3:I1} ${4:I2} ${5:J1} ${6:J2} ${7:K1} ${8:K2} /\n/"
+},
+"COPY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "复制数组：源关键字 目标关键字 [box] /"
+},
+"ADD": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "数组加常数：关键字 增量 [box] /"
+},
+"MULTIPLY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "数组乘常数：关键字 乘子 [box] /"
+},
+"MAXVALUE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"MINVALUE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"OPERATE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定井控制和如果不满足为控制设置的限制要执行的操作"
+},
+"GRIDFILE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许将计算结果保存到EGRID(*.EGRID)和INIT(*.INIT)格式的文件中"
+},
+"GRIDUNIT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定网格的长度单位,并指定是否需要使用MAPAXES进行坐标转换"
+},
+"MAPUNITS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词用于指定MAPAXES关键词指定的测量单位"
+},
+"MAPAXES": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "地图坐标轴定义(角点网格坐标系)"
+},
+"GDORIENT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"INIT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "该关键词是INIT的开头"
+},
+"RPTGRID": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"TRANX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许显式指定传导值(如果显式未指定这些值,则程序将根据网格属性自3cP·rmcP·rbcP·rcc动计算它们)(METRIC:day·bar,"
+},
+"TRANY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许显式指定传导值(如果显式未指定这些值,则程序将根据网格属性自3cP·rmcP·rbcP·rcc动计算它们)(METRIC:day·bar,"
+},
+"TRANZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许显式指定传导值(如果显式未指定这些值,则程序会根据网格属性进行3cP·rmcP·rbcP·rcc自动计算)(METRIC:day·bar,"
+},
+"DEPTH": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定给定块的深度"
+},
+"DZNET": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定网格块的有效功率(厚度)(METRIC:m,FIELD:ft,LAB:cm)"
+},
+"THCONR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定岩石的导热系数(METRIC:kJ/m/day/K,FIELD:BTU/ft/day/◦R,LAB:J/cm/hour/K)"
+},
+"HEATCR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定每个网格块的岩石比热容量值(METRIC:kJ/m3/K,FIELD:BTU/ft3/◦R,LAB:J/cm3/K)"
+},
+"AQUNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "用于指定数值含水层(由AQUCON关键词指定的)与模型块的连接"
+},
+"AQUCON": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "用于指定数值含水层(由AQUNUM关键词指定的)与模型单元格的连接点"
+},
+"PINCHNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词用于指定尖灭区域,在这区域中根据PINCHREG中指定的数据为相应区域将被创建非相邻连接"
+},
+"PINCHOUT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "单元格的非相邻连接"
+},
+"ADDZCORN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词为ZCORN指定的网格块顶点深度的数组添加常数"
+},
+"COORDSYS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"NEWTRAN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"OLDTRAN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"EDITNNC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "使用关键词可以更改由断层创建的非相邻网格连接"
+},
+"PORV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定单元格的有效孔隙体积(METRIC:rm3,FIELD:rb,LAB:rcc)(参见4.12节)"
+},
+"JFUNC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "该关键词指定在缩放相对渗透率时,毛管压力将根据列维列特J函数计算"
+},
+"FLUXNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "在此,对于每个格网单元格输入等于该单元格所属流动区域号的数字"
+},
+"MULTIREG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许将属于模型特定区域的单元格的任何格网参数乘以数字"
+},
+"ADDREG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"EQUALREG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"COPYREG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"THCONSF": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "从零到一的α数字由此关键词指定"
+},
+"NXFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"NYFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"NZFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"AMALGAM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定局部网格细化的组合"
+},
+"AQUNNC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"AUTOCOAR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"BCCON": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"BIOTCOEF": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"BTOBALFA": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"BTOBALFV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"CIRCLE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"COALNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "在这里,对于每个网格单元指定等于在煤层甲烷模型中其属于煤属性区域号的值–2.33"
+},
+"COARSEN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定模型块的粗化"
+},
+"COLLAPSE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"CRITPERM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"CSTRESS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DEPTHZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFF": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFFMR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFFMTHT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFFMX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定扩散系数,这些系数计算为每个块的+X面,例如坐标为[I,J,K]和[I+1,J,K]的块之间"
+},
+"DIFFMY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定扩散系数,这些系数计算为每个块的+Y面,例如坐标为[I,J,K]和[I,J+1,K]的块之间"
+},
+"DIFFMZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "这个关键词可以使用如果在笛卡尔网格的RUNSPEC部分中由DIFFUSE关键词启用了分子扩散选项"
+},
+"DIFFR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFFTHT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFFX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFFY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DIFFZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DISPERC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DOMAINS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DPGRID": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词可用于计算双孔隙度或双渗透率的情况下(2.32.1),其由DUALPORO,DUALPERM关键词来指定"
+},
+"DRV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DTHETAV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DUMPFLUX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"DZMATRIX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词是DZMTRXV关键词的完整类似物"
+},
+"DZMTRX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "为整个网格需要指定一个值"
+},
+"DZMTRXV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "为每个基质块需要指定一个值"
+},
+"EDITNNCR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "使用关键词可以替换由断层创建的非相邻网格连接"
+},
+"EQLZCORN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"EXTFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"EXTHOST": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"EXTREPGL": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"FLUXREG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"FLUXTYPE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HALFTRAN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HEATCRT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词为每个网格块指定岩石比热容对温度T的依赖系数值(METRIC:kJ/m3/K2,FIELD:BTU/ft3/◦R2,LAB:J/cm3/K2)"
+},
+"HMAQUNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HMFAULTS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HMMLAQUN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HMMULTFT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HMMULTSG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HRFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HXFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HYFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"HZFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"IHOST": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"INRAD": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许指定径向局部网格细化的内半径"
+},
+"IONROCK": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定岩石离子交换能力(METRIC:kg-mol/rm3,FIELD:lb-mol/rb,LAB:g-mol/rcc)"
+},
+"ISOLNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"JFUNCR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "在这种情况下,毛管压力将根据列维列特J-函数将被计算"
+},
+"LAME": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"LGRCOPY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "局部网格细化的块(LGR关键词)继承父网格块的岩石属性"
+},
+"LINKPERM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"LTOSIGMA": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词可用于双孔隙度计算(2.32.1),的情况下如果启用粘滞位移选项(VISCD,"
+},
+"LX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"LXFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"LY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"LYFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"LZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"LZFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"MINNNCT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许指定传导的限制值,低于该限制值将删除非相邻连接"
+},
+"MINPORV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"MPFANUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"MPFNNC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"MULTREGD": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"MULTREGH": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"MULTREGP": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词给属于模型特定区域的单元格指定孔隙体积乘数"
+},
+"NINENUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"NMATOPTS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"NODPPM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"OLDTRANR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"OUTRAD": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PARAOPTS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PEBI": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PERMAVE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PERMJFUN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PERMXY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PERMYZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PERMZX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PETGRID": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词允许使用*.GSG格式的外部二进制文件来指定网格几何"
+},
+"PINCHREG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词在尖灭下切除非激活层的情况下指定用于调节通过非活动单元格创建非相邻连接的参数"
+},
+"PINCHXY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词在尖灭时指定X和Y方向上层宽度阈值"
+},
+"PLYRMDEN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"POELCOEF": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PRATIO": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"QMOBIL": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"RADFIN4": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"RESVNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词开始输入指定的储层数据COORD"
+},
+"RHO": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"ROCKFRAC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词用于计算岩石体积"
+},
+"ROCKV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词只能用于热模拟时THERMAL"
+},
+"RPTGRIDL": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"RPTINIT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"RPTISOL": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SIGMA": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词可用于计算双孔隙度或双渗透率的情况下(2.32.1),其由DUALPORO,DUALPERM关键词来指定"
+},
+"SIGMAGD": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SIGMAGDV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SIGMATH": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "该关键词为创建导热指定公共乘数,该导热确定每个基质块的基质和裂缝之间导热关系"
+},
+"SIGMAV": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词可用于双孔隙度计算中(2.32.1),其由DUALPORO关键词来指定"
+},
+"SMODULUS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SMULTX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SMULTY": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SMULTZ": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SOLVCONC": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SOLVDIMS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SOLVDIRS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SOLVNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"SOLWNUM": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "在这里,对于每个网格单元格,输入等于饱和表号的数字,它应用于此单元格在吸附固相高浓度的极限中"
+},
+"THCGAS": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定气相的导热率BTU/ft/day/◦R,LAB:IM(THCgas)GESTMONEIN"
+},
+"THCOIL": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定油相的导热率(THCoil)(METRIC:kJ/m/day/K,FIELD:◦BTU/ft/day/R,LAB:J/cm/hour/K)"
+},
+"THCROCK": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词指定岩石的导热率(THCrock)(METRIC:kJ/m/day/K,FIELD:◦BTU/ft/day/R,LAB:J/cm/hour/K"
+},
+"THCWATER": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "该导热率用于计算流动相的导热率平均值和按孔隙度加权的岩石的导热率平均值(THCaverage)"
+},
+"THELCOEF": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"THERMEXR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"TRANGL": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"TRANR": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"TRANTHT": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"USEFLUX": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": "此关键词在tNavigator中切割时使用"
+},
+"USENOFLO": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"VEDEBUG": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"VEFIN": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"YMODULE": {
+"label": "网格/几何",
+"scope": "storage.type.grid.tnav",
+"desc": ""
+},
+"PVTW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "水 PVT：参考压力 Bw 压缩系数 粘度 粘度随压变化 /",
+"snip": "PVTW\n  ${1:Pref} ${2:Bw} ${3:Cw} ${4:visc} ${5:0} /"
+},
+"PVCDO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "死油 PVT(常压缩)：参考压力 Bo 压缩系数 粘度 粘度压变 /"
+},
+"PVDO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "死油 PVT 表：压力 Bo 粘度"
+},
+"PVCO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词用于指定含气石油(可压缩)的PVT属性"
+},
+"PVTO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "活油 PVT 表：溶解气油比Rs 压力 Bo 粘度"
+},
+"PVDG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "干气 PVT 表：压力 Bg 粘度"
+},
+"PVTG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "湿气 PVT 表：压力 Rv Bg 粘度"
+},
+"ROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "岩石压缩性：参考压力 压缩系数 /",
+"snip": "ROCK\n  ${1:Pref} ${2:Cr} /"
+},
+"ROCKTAB": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DENSITY": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "地面密度：油 水 气 (kg/m3) /",
+"snip": "DENSITY\n  ${1:oil} ${2:water} ${3:gas} /"
+},
+"GRAVITY": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "以 API/比重 给定流体密度 /"
+},
+"STCOND": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此外,指定的温度用于计算油相中组分的焓(见4.10.3节)"
+},
+"SWOF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "油水相渗表：Sw Krw Krow Pcow",
+"snip": "SWOF\n  ${1:Sw} ${2:Krw} ${3:Krow} ${4:Pcow}\n/"
+},
+"SGOF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "油气相渗表：Sg Krg Krog Pcog",
+"snip": "SGOF\n  ${1:Sg} ${2:Krg} ${3:Krog} ${4:Pcog}\n/"
+},
+"SLGOF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "当油和气是活性相时用于指定系统的相对渗透率表格(作为液体饱和度的关系)"
+},
+"SWFN": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "水相渗表：Sw Krw Pcow"
+},
+"SGFN": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "气相渗表：Sg Krg Pcog"
+},
+"SOF2": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于为每个饱和区域(在TABDIMS中考虑的)指定两相水油系统的相对渗透率表"
+},
+"SOF3": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "三相油相渗表：So Krow Krog"
+},
+"SGWFN": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于为每个区域(在TABDIMS中考虑的)指定两相气-水系统的相对渗透率表"
+},
+"SWL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "指定每个网格块中用于端点缩放的最小水饱和度"
+},
+"SWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SWU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "指定每个网格块中用于端点缩放的最大水饱和度"
+},
+"SGL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "指定每个网格块中用于端点缩放的最小气饱和度"
+},
+"SGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SGU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "指定每个网格块中用于端点缩放的最大气饱和度"
+},
+"SOWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SOGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"KRW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"KRO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"KRG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PCW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许指定在缩放端点时使用的最大油-水毛管压力(METRIC:bar,FIELD:psi,LAB:atm)"
+},
+"PCG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许指定在缩放端点时使用的最大油-气毛管压力(METRIC:bar,FIELD:psi,LAB:atm)"
+},
+"RSVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "溶解气油比随深度：深度 Rs"
+},
+"RVVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词应与EQUI一起使用；指定每个平衡区的汽化油浓度的分布"
+},
+"PBVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词应与EQUI一起使用；指定每个平衡区中深度与油泡点之间的关系"
+},
+"PDVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "13.18.6)关键词进行平衡初始化的情况下,此数据将用于计算初始条件(参见2.3节)"
+},
+"ZMFVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在组分模型对于每个平衡区域定义储层混合物成分根据深度的分布(EQLDIMS,EQLNUM,,参见根据平衡条件计算初始分布"
+},
+"TEMPVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词对于每个平衡区域根据深度指定初始温度分布表格(EQLDIMS,"
+},
+"STONE1": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "Stone I 三相相渗模型"
+},
+"STONE2": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "Stone II 三相相渗模型"
+},
+"STONE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "没有指定这些关键词之一,则将默认使用贝克线性模型–2.6.3.3"
+},
+"FILLEPS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许将每个块的相对相渗透率端点值写入*.INIT格式的二进制文件中"
+},
+"SCALECRS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "定相对渗透率端点的三点缩放方法"
+},
+"MISCIBLE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许在考虑混相驱计算中处理碳氢化合物的相对渗透率和毛管压力"
+},
+"VISCREF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词可用于温度选项(2.31)或热模拟(THERMAL,"
+},
+"CNAMES": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "组分名称列表(组分模型) /"
+},
+"EOS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "状态方程类型(组分模型)：PR/SRK 等 /"
+},
+"ACF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个EoS区域中对于输入组分模型中的所有组分定义偏心因子"
+},
+"BIC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个EoS区域中对于输入组分模型中的所有组分定义相互作用系数"
+},
+"MW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定烃组分的分子量(METRIC:kg/kg-mol,FIELD:lb/lb-mol,LAB:g/g-mol)"
+},
+"OMEGAA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OMEGAB": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PCRIT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定组分的临界压力(METRIC:kPa,FIELD:psi,LAB:atm),用在计算气16的摩尔和质量密度公式中"
+},
+"TCRIT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定组分的临界温度(METRIC:◦C,FIELD:◦F,LAB:◦C),用在计算气16的摩尔和质量密度公式中"
+},
+"VCRIT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "如果此关键词指定了,则由它指定的参数用于地层条件下的计算,由VCRITS指定的参数用于表面条件下的计算"
+},
+"ZCRIT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个EoS区域中对于输入组分模型中的所有组分定义临界Z因子"
+},
+"SSHIFT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定所有组分的si剪切参数(见公式121)"
+},
+"PARACHOR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定组分的等张比容(Dynes1/4cm1/4/moles)"
+},
+"SPECHEAT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词只能用于温度选项–见2.31节"
+},
+"SPECROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词只能用于温度选项–2.31节"
+},
+"RTEMP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在使用等温组分模型情况下定义给定EoS区域的恒定温度(METRIC:◦C,FIELD:◦F,LAB:◦C)"
+},
+"RTEMPVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "关键词用于由温度选项(2.31)根据深度指定储层的初始温度(METRIC:◦C,FIELD:◦F,LAB:◦C)"
+},
+"ROCKOPTS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词用于指定岩石压实(压缩)选项"
+},
+"OVERBURD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "上覆岩层压力表(岩石压缩性用)"
+},
+"ENPTVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ENKRVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"MSFN": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许在RUNSPEC部分中使用由MISCIBLE关键词指定的混相驱模型的相对渗透率曲线"
+},
+"SORWMIS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "水和气的计算中。在包括水相的混相驱模拟时,关键词可以省略"
+},
+"SGCWMIS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "水和气的计算中。在包括水相的混相驱模拟时,关键词可以省略"
+},
+"TLPMIXPA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PMISC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定根据压力模拟从不混相驱到混相驱过渡的表格关键词是可选的,只能用于存在可混溶性的计算中关键词)"
+},
+"SWOFLET": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SGOFLET": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLYVISC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词把溶液粘度乘数指定作为聚合物浓度的函数(参见2.18)节"
+},
+"PLYROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词定义用于模拟聚合物驱的岩石属性(参见2.18节)"
+},
+"PLYADS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定石吸附聚合物的函数(请见2.18：聚合物驱)"
+},
+"PLYMAX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词指定聚合物和盐浓度,用于计算流体的聚合物组分的最大粘度"
+},
+"PLYSHEAR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在模拟聚合物驱时指定聚合物剪切的稀释数据(即在2.18.5.2部分的公式294中指定聚合物粘度乘数Msh)(参见2.18节)"
+},
+"SURFVISC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定水溶液粘度对表面活性剂浓度的关系表(表面活性剂SURFACT–2.28节)"
+},
+"SURFADS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SURFST": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定表面张力对水中表面活性剂浓度的关系表–2.28)"
+},
+"FOAMADS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "每个表格由两列组成:1.周围岩石溶液中泡沫的局部浓度"
+},
+"PVTGW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TBOIL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键此在使用Ncomponents计算时定义组分的沸点(见三节)"
+},
+"LBCCOEF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在Lohrenz-Bray-Clark相关粘度计算公式(3.6.1.1)中重新定义系数"
+},
+"ZMF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于指定每个网格块的初始组分成分(值分布z′c=Nc/Ntotctotn′c∑Nc)"
+},
+"XMF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于为每个网格块指定初始油组分成分(油相中组分的浓度)"
+},
+"YMF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于为每个网格块指定初始气组分成分(气相中组分的浓度)"
+},
+"KRWR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"KRORW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"KRORG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"KRGR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISWL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISWU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISGL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISGU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HEATVAP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词只能用于热模拟时THERMAL"
+},
+"ACFS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在表面条件计算下在每个EoS区域中对于输入组分模型中的所有组分定义偏心因子"
+},
+"ACTCO2S": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词为CO2STORE选项中使用的CO2指定活动系数模型,以便考虑到盐析效应"
+},
+"ADSALNOD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定用于计算岩石吸附聚合物的盐浓度值(PLYADSS关键词)"
+},
+"ADSORP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定表面活性剂、聚合物、碱、泡沫和示踪剂的吸附等温线系数"
+},
+"ALKADS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定碱吸附的函数(碱性水驱在2.27节中描述)"
+},
+"ALKROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词指定了对碱性吸附的岩石属性,即吸附指数(碱性水驱在2.27节中描述)"
+},
+"ALPOLADS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ALSURFAD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ALSURFST": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"APIGROUP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "在使用API追踪选项时,此关键词指定石油PVT表组的最大数量–2.9.8"
+},
+"AQUTAB": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定Carter-Tracy含水层的影响函数表(表格的数量由AQUDIMS关键词确定)"
+},
+"BDENSITY": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词词定盐水表面密度随盐浓度的变化(见5.9.5节),它使用于激活矿化水选项进行计算(BRINE关键词)"
+},
+"BGGI": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"BICS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在表面条件计算下在每个EoS区域中对于输入组分模型中的所有组分定义互相作用系数"
+},
+"BIOFPARA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"BOGI": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"COALADS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"COALPP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"COMPVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在组分模型中对于每个平衡区域指定储层混合物成分对深度的关系表格(见4.25.2节)"
+},
+"COPYBOX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"CREF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在液相中指定模型组分的可压缩性(METRIC:1/bar,FIELD:1/psi,LAB:1/atm)"
+},
+"CREFW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在模拟多组分水时指定水组分的可压缩性值"
+},
+"CREFWS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在计算时定义在表面条件下指定水组分可压缩性的方案"
+},
+"DENAQA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定计算水密度的系数(35公式)"
+},
+"DEPTHTAB": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DIAGDISP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DIFFAGAS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词为考虑到化学势梯度影响下扩散的模型指定每个组分的气相扩散系数(METRIC:m2/day,FIELD:ft2/day,LAB:cm2/min)"
+},
+"DIFFAWAT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DIFFC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "默认：第三个参数的值(气体中气扩散系数)"
+},
+"DIFFCGAS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定每个组分的气相扩散系数(METRIC:m2/day,FIELD:ft2/day,LAB:cm2/min)"
+},
+"DIFFCOAL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定在模拟煤层甲烷时描述气体扩散的数据(2.33)"
+},
+"DIFFCWAT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定每个组分的水相扩散系数(METRIC:m2/day,FIELD:ft2/day,LAB:cm2/min)"
+},
+"DIFFDP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DIFFMICP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DISPERSE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DPKRMOD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"DREF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "指定井底压力的参考深度"
+},
+"DREFS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在热模拟时在表面条件下指定在参考压力和温度下的组分密度(THERMAL,"
+},
+"DSPDEINT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"EHYSTR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词用于指定相对渗透率和毛管压力的滞后–2.8"
+},
+"EHYSTRR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词用于指定相对渗透率的滞后–2.8"
+},
+"ENDPOINT_SPECIFIERS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ENPCVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ENSPCVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"EOSS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ESSNODE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定盐浓度值表以便后续指定水油系统的表面张力(SURFSTES关键词)"
+},
+"FHERCHBL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"FOAMDCYO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定泡沫衰减对油饱和度的依赖性"
+},
+"FOAMDCYW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定泡沫衰减对水饱和度的依赖性"
+},
+"FOAMFCN": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词根据毛细管数指定由泡沫引起的气相流动性降低因素(公式314中的Fc因素)"
+},
+"FOAMFRM": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词根据降低移动性参考因素指定由泡沫引起的气相流动性降低因子"
+},
+"FOAMFSC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词根据形成泡沫的表面活性剂浓度指定指定气体移动性降低因素(公式314中的Fs因素)"
+},
+"FOAMFSO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词根据油饱和度指定由泡沫引起的气相流动性降低因素(公式314中的Fo因素)"
+},
+"FOAMFST": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词根据形成泡沫的表面活性剂浓度指定气/水的表面张力"
+},
+"FOAMFSW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词根据水饱和度指定由泡沫引起的气相流动性降低因素(公式314中的Fw因素)"
+},
+"FOAMMOB": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定了气相流动性因子对泡沫浓度的依赖性"
+},
+"FOAMMOBP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词设定了由泡沫引起的气相流动系数对油压的依赖性"
+},
+"FOAMMOBS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定由泡沫引起的气相动性对气流速度的依赖性"
+},
+"FOAMOPTS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定模拟泡沫选项"
+},
+"FOAMROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词对泡沫选项模型指定岩石属性(参见泡沫模拟)"
+},
+"GASDENT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"GASJT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"GASVISCT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"GETDATA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"GIALL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"GINODE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"GRAVCONS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"GSF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在使用水气选项或保存CO2选项模型中用于指定气体的相对渗透率"
+},
+"HDISP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HMPROPS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HMROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HMROCKT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HMRREF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWKRO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWKRORG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWKRORW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWKRW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWKRWR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWPCW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWSOGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWSOWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWSWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWSWL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWSWLPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HWSWU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HYDRHEAD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HYMOBGDR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"HYSTCHCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IMKRVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IMPCVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IMPTVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IMSPCVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"INTPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IONEX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IONXROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IONXSURF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定溶液和表面活性剂之间单价/二价阳离子的交换常数"
+},
+"IPCG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"IPCW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISGLPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISOGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISOWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ISWLPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LANGMPL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在模拟煤层甲烷时缩放用于计算单元格中吸附容量的压力(第2.33节)"
+},
+"LANGMUIR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定用于模拟煤层甲烷的煤表面上气体浓度表格(第2.33节)"
+},
+"LANGSOLV": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LCUNIT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定测量单位为在LINCOM关键词中定义的油、水、气的线性组合"
+},
+"LKRO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中最大油饱和度下指定油相对渗透率值以便在低盐度水模拟时用于缩放油相对渗透率(油润湿)"
+},
+"LKRORG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中临界气饱和度下指定油相对渗透率值以便在低盐度水模拟时用于缩放油相对渗透率(油润湿)"
+},
+"LKRORW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中临界水饱和度下指定油相对渗透率值以便在低盐度水模拟时用于缩放油相对渗透率(油润湿)"
+},
+"LKRW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中最大水饱和度下指定水相对渗透率值以便在低盐度水模拟时用于缩放水相对渗透率(油润湿)"
+},
+"LKRWR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中临界油饱和度下指定水相对渗透率值以便在低盐度水模拟时用于缩放水相对渗透率(油润湿)"
+},
+"LPCW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在油水系统中指定每个网格块的最大毛管压力值(METRIC:bar,FIELD:psi,LAB:atm),当模拟低盐度水时,它用于缩放油-水系统"
+},
+"LSALTFNC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LSOGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中指定按气临界油饱和度值(即按气的油相对渗透率为0的最大饱和度值),其在低盐度水模拟时按气体饱和度表用于缩放油相对渗透率(油润湿)"
+},
+"LSOWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中指定按水临界油饱和度值(即按水的油相对渗透率为0的最大饱和度值),其在低盐度水模拟时用于缩放按水的油相对渗透率(油润湿)"
+},
+"LSWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中指定临界水饱和度值(即水相对渗透率为0的最大水饱和度值),其在低盐度水模拟时按水饱和度表用于缩放水相对渗透率(油润湿)"
+},
+"LSWL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许指定每个网格块中封存水的饱和度(即在水饱和度函数表中最低水饱和度),当模拟低盐度水时,它用于根据水表格缩放油-水系统的毛管压力(油润湿)和"
+},
+"LSWLPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许指定每个网格块中封存水的饱和度(即在水饱和度函数表中最低水饱和度),当模拟低盐度水时,它用于缩放油-水系统的毛管压力(油润湿)"
+},
+"LSWU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许指定每个网格块中最大水的饱和度(即在水饱和度函数表中最低大饱和度),当模拟低盐度水时,它用于缩放油-水系统的毛管压力(油润湿)和水相对渗透"
+},
+"LWKRO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWKRORG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWKRORW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWKRW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWKRWR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWPCW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWSOGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWSOWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWSWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWSWL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWSWLPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"LWSWU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"MASSFLOW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"MINERAL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"MISC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定根据溶剂部分模拟从不混相驱到混相驱过渡的表格注入溶剂模型见2.21节"
+},
+"MLANG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定煤表面上最大气体浓度值,该值将用于缩放由LANGMUIR关键词以表格形式指定的Langmuir吸附等温线"
+},
+"MLANGSLV": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"MWS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在表面条件计算下在每个EoS区域中对于输入组分模型中的所有组分定义分子量(METRIC:kg/kg-mol,FIELD:lb/lb-mol,L"
+},
+"NOWARNEP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OILCOMPR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OILDENT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OILJT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OILMW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OILVISCT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词可用于温度选项(2.31)和热模拟(THERMAL,"
+},
+"OILVTIM": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OMEGAAS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OMEGABS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"OPERATER": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "使用此关键词可以给属于规定的模型区域的单元格指定网格参数的算术运算"
+},
+"PCFACT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PCG32D": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PCRITS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在表面条件计算下在每个EoS区域中对于输入组分模型中的所有组分定义临界压力(METRIC:bara,FIELD:psia,LAB:atma)"
+},
+"PCW32D": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PECOEFS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PEGTABX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PEKTABX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PERMFACT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLMIXPAR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词指定了聚合物驱粘度计算的Todd-Longstaff混合参数(参见2.18节)"
+},
+"PLYADSS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLYATEMP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLYCAMAX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定用于聚合物驱建模的聚合物吸附的最大值(参见2.18.聚合物驱替节)"
+},
+"PLYESAL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在计算聚合物属性时指定用于计算有效盐度的系数"
+},
+"PLYKRRF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLYMWINJ": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLYOPTS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLYTRRF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在聚合物驱建模(参见2.18.聚合物驱替节)时指定由PLYROCK或PLYKRRF关键词给定的岩石剩余阻力系数的温度依赖性"
+},
+"PLYTRRFA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PLYVMH": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PMAX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "关键词指定在计算过程中可以实现的压力值,以及调节系统总可压缩性的检查附加数据"
+},
+"PPCWMAX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定饱和区域的最大毛管压力值"
+},
+"PRCORR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "在使用此关键词时,将使用修改罗宾逊-蓬状态方程"
+},
+"PREF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定液相中模型组分的参考压力(METRIC:bar,FIELD:psi,LAB:atm),这压力用于计算压力p和温度T下液相中组分k的密度(参"
+},
+"PREFS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PSWRG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PSWRO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PVDS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于指定溶剂的PVT属性"
+},
+"PVTGWO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PVTSOL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PVTWSALT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"PVZG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于指定干气的PVT属性(使用可压缩系数)"
+},
+"QHRATING": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"RBEDCONT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"RIVRXSEC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ROCK2D": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ROCK2DTR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ROCKPAMA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词为煤层甲烷指定帕尔默冷曼苏里岩石压实模型(Palmer-MansooriRockCompactionModel)的参数"
+},
+"ROCKTABH": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ROCKTABW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ROCKTHSG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ROCKTSIG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ROCKWNOD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"RPTPROPS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"RSCONST": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "关键词用于指定含气油中的溶解气的恒定和均匀浓度"
+},
+"RSCONSTT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词用于为每个PVT区域指定油中脱气油的浓度(恒定和均匀对于每个区域)"
+},
+"RSGI": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"RTEMPA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "关键词用于由温度选项(2.31)指定储层的初始温度(METRIC:◦C,FIELD:◦F,LAB:◦C)"
+},
+"RVCONST": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "关键词用于气体中指定油的恒定和均匀浓度"
+},
+"RVCONSTT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "关键词为每个PVT区域指定气体中油的恒定和均匀浓度"
+},
+"RVGI": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"RWGSALT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SALINITY": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "关键词)或CO2二氧化碳溶解度选项(CO2SOL关键词)与默认CO2溶性数据情况下,或使用多个组分在水中溶解度选项情况下(GASSOL关键词)"
+},
+"SALTMF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SALTNODE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定用于计算聚合物溶液粘度的盐浓度值"
+},
+"SALTSOL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SCALELIM": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定饱和度表点的缩放限制"
+},
+"SDENSITY": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词指定了混相驱替模型中注入混相气体的表面密度,该密度由RUNSPEC部分中的关键词MISCIBLE指定"
+},
+"SGF32D": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SGLPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SHRATE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此个关键词允许定义对数形式的聚合物剪切稀释/增稠的剪切速率形式和剪切速率常数"
+},
+"SKPRPOLY": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SKPRWAT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SKRO": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中在最大油饱和度下允许指定混合系统的油相对渗透率值,其在注入表面活性剂模拟时用于缩放油相对渗透率"
+},
+"SKRORG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SKRORW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中在临界水饱和度下允许指定混合系统的油相对渗透率值,其在注入表面活性剂模拟时用于缩放油相对渗透率"
+},
+"SKRW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中在最大水饱和度下允许指定混合系统的水相对渗透率值,其在注入表面活性剂模拟时用于缩放水相对渗透率"
+},
+"SKRWR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中在临界油饱和度下允许指定混合系统的水相对渗透率值,其在注入表面活性剂模拟时用于缩放水相对渗透率"
+},
+"SOCRS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词允许指定按水临界含油饱和度,在使用注入表面活性剂模型时它对于由SURFNUM指定的混合区使用于饱和表终点的缩放这关键词的操作类似于SOWCR关"
+},
+"SOF32D": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SOMGAS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SOMWAT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于指定最小油饱和度的关系表(用于三相模型–第一史东模型,由STONE1关键词指定)作为水饱和度的函数"
+},
+"SPECIES": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SSFN": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "用于指定气相和溶剂相的相对渗透率表"
+},
+"SSGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SSGL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SSHIFTS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定所有组分的si剪切参数(见公式121)"
+},
+"SSOGCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SSOWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中允许指定混合系统的按水临界油饱和度值(即按水的油相对渗透率为0的最大饱和度值),其在注入表面活性剂模拟时用于缩放按水的油相对渗透"
+},
+"SSWCR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中允许指定混合系统的临界水饱和度(即水相对渗透率为0的最大水饱和度),其在注入表面活性剂模拟时用于缩放水相对渗透率"
+},
+"SSWL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中允许指定混合系统的封存水饱和度(即在水饱和度函数表中最低水饱和度),其在注入表面活性剂模拟时用于缩放按水和气的油相对渗透率"
+},
+"SSWU": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在每个网格块中允许指定混合系统的最大水饱和度(即在水饱和度函数表中最大水饱和度),其在注入表面活性剂模拟时用于缩放水相对渗透率"
+},
+"STOG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词以表格形式在油气系统中指定表面张力对压力的依赖性"
+},
+"STONE1EX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"STOW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词以表格形式在油水系统中指定表面张力对压力的依赖性"
+},
+"STWG": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SURFADDW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词定义权重系数以计算相对渗透率作为油润湿和水润湿(疏水饱和度)和用水润湿(亲水饱和度)的加权平均值"
+},
+"SURFCAPD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词定义表面活性剂的毛细稀释函数"
+},
+"SURFESAL": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在计算表面活性剂属性时指定用于计算有效盐度的系数"
+},
+"SURFOPTS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SURFROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词定义表面活性剂的岩石属性(有关表面活性剂,部分)"
+},
+"SURFSTES": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在水油系统中以表格形式指定表面张力对表面活性剂(2.28)和盐浓度的关系"
+},
+"SWATINIT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "使用关键词可以指定网格块的初始水饱和度,模拟器通过缩放相对渗透率的端点应该来获得它们"
+},
+"SWF32D": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"SWLPC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TBOILS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TCRITS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在表面条件计算下在每个EoS区域中对于输入组分模型中的所有组分定义临界温度(METRIC:K,FIELD:◦R,LAB:K)"
+},
+"TEMPNODE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词以表格形式指定用于计算聚合物溶液粘度的温度值"
+},
+"TEMPTVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"THCO2MIX": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TLMIXPAR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "是必需的。混相驱模型的详细描述见2.6.13节"
+},
+"TOLCRIT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定临界饱和度的容许公差(机器0),从而根据初始相对渗透率改变确定临界饱和度表的方法"
+},
+"TPAMEPS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TPAMEPSS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TRACERKM": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TRACERKP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TRACITVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TRACTVD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TRADS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词以表格形式指定示踪剂在岩石上的吸附函数"
+},
+"TRDCY": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定示踪剂的半衰期"
+},
+"TRDIF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定示踪剂的扩散系数"
+},
+"TRDIS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TREF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定液相中模型组分的参考温度(METRIC:K,FIELD:◦R,LAB:K),这压力用于计算压力p和温度T下液相中组分k的密度(参见4.6."
+},
+"TREFS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TRNHD": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"TRROCK": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定用于模拟示踪剂在岩石上的吸附的属性(2.19.3)"
+},
+"TZONE": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词控制过渡区的选项"
+},
+"VCRITS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在表面条件计算下在每个EoS区域中对于输入组分模型中的所有组分定义临界体积(METRIC:m3/kg-mol,FIELD:ft3/lb-mol"
+},
+"VDFLOW": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"VDFLOWR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"VEFRAC": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"VEFRACP": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"VEFRACPV": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"VEFRACV": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"VISCAQA": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定计算水粘度的系数(36公式)"
+},
+"WAGHYSTR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词指定滞后模型的参数"
+},
+"WATDENT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"WATJT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"WATVISCT": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "该关键词可用于温度选项(2.31)或热模拟(THERMAL,"
+},
+"WSF": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在使用水气选项或保存CO2选项模型中用于指定水的相对渗透率"
+},
+"ZCRITS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词在表面条件计算下在每个EoS区域中对于输入组分模型中的所有组分定义临界Z因子"
+},
+"ZFACT1": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "如果有多个状态方程区(EOS)，则应输入所有状态方程区的数据(状态方程区的数量等于TABDIMS关键词的参数9)"
+},
+"ZFACT1S": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"ZFACTOR": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": "此关键词为每个组分指定Zc,0系数,以计算气体的摩尔和质量密度"
+},
+"ZFACTORS": {
+"label": "物性(PVT/岩石/相渗)",
+"scope": "support.type.props.tnav",
+"desc": ""
+},
+"WELSPECS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井头：井名 井组 I J 参考深度 优先相(OIL/WAT/GAS/LIQ) ... /",
+"snip": "WELSPECS\n  '${1:WELL}' '${2:GROUP}' ${3:I} ${4:J} ${5:2500} '${6:OIL}' /\n/"
+},
+"COMPDAT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "射孔连接：井名 I J K1 K2 状态(OPEN/SHUT) 表号 传导率 井径 Kh 表皮 D 方向 /",
+"snip": "COMPDAT\n  '${1:WELL}' ${2:I} ${3:J} ${4:K1} ${5:K2} '${6:OPEN}' 1* 1* ${7:0.15} /\n/"
+},
+"COMPDATL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "局部网格射孔连接(同 COMPDAT，多 LGR 名一列) /"
+},
+"WCONPROD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "生产井控制：井名 状态 控制模式(ORAT/WRAT/GRAT/LRAT/RESV/BHP/THP) 各目标值 /",
+"snip": "WCONPROD\n  '${1:WELL}' '${2:OPEN}' '${3:ORAT}' ${4:oilRate} 4* ${5:BHPmin} /\n/"
+},
+"WCONINJE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "注入井控制：井名 注入相(WATER/GAS/OIL) 状态 模式(RATE/RESV/BHP/THP) 目标 /",
+"snip": "WCONINJE\n  '${1:WELL}' '${2:WATER}' '${3:OPEN}' '${4:RATE}' ${5:rate} 1* ${6:BHPmax} /\n/"
+},
+"WCONHIST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "历史生产井：井名 状态 控制模式 产油 产水 产气 ... /",
+"snip": "WCONHIST\n  '${1:WELL}' '${2:OPEN}' '${3:ORAT}' ${4:oil} ${5:water} ${6:gas} /\n/"
+},
+"WCONINJH": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "历史注入井：井名 注入相 状态 地面注入量 BHP THP ... /",
+"snip": "WCONINJH\n  '${1:WELL}' '${2:WATER}' '${3:OPEN}' ${4:rate} 1* ${5:BHP} /\n/"
+},
+"WELTARG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "重设井目标：井名 项(ORAT/BHP/...) 新值 /",
+"snip": "WELTARG\n  '${1:WELL}' '${2:ORAT}' ${3:value} /\n/"
+},
+"WELOPEN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "开关井/射孔：井名 状态(OPEN/SHUT/STOP) [I J K] /",
+"snip": "WELOPEN\n  '${1:WELL}' '${2:SHUT}' /\n/"
+},
+"WEFAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井效率因子：井名 效率(0~1) /"
+},
+"WECON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井经济极限：井名 最小产油 最大含水 最大气油比 ... /"
+},
+"WLIST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词创建井名列表,以便在其他井关键词中使用它们,以便同时指定几个井"
+},
+"WTEST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定检查关闭井的说明"
+},
+"WPIMULT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在井近似时允许将射孔井段的传导系数乘以指定的数字–2.15.1节"
+},
+"WPITAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于给井分配PI乘数表格"
+},
+"WSEGSICD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将给定的井阶段指定为多段井中螺旋流入控制设备(aicd)(inflowcontroldevice–ICD)(有关多段井操作的说明"
+},
+"WSEGVALV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "每个井的数据必须/符号被结尾"
+},
+"WELSEGS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义多段井阶段的结构(第2.17节)"
+},
+"COMPSEGS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义多段井钻开的结构(第2.17节)"
+},
+"WELLINJE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "tNavigator 注入井控制(组分/注气常用) /",
+"snip": "WELLINJE\n  '${1:WELL}' '${2:GAS}' '${3:OPEN}' '${4:RESV}' ${5:rate} /\n/"
+},
+"WINJGAS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "注入气组成来源(组分模型) /"
+},
+"WINJTEMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在使用热选项THERMAL时指定注入的水、气体和蒸汽的状态"
+},
+"GRUPTREE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井组层级：子组 父组 /",
+"snip": "GRUPTREE\n  '${1:child}' '${2:parent}' /\n/"
+},
+"GCONPROD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井组产量控制：组名 控制模式 目标 ... /",
+"snip": "GCONPROD\n  '${1:GROUP}' '${2:ORAT}' ${3:target} /\n/"
+},
+"GCONINJE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井组注入控制：组名 注入相 控制模式 目标 ... /"
+},
+"GECON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词可以为井组,或以为名称以特定组合开头的所有组指定生产经济限制"
+},
+"GRUPNET": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义标准生产管网的结构–2.15.11"
+},
+"NODEPROP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义扩展管网的节点属性(扩展管网由NETWORK关键词指定)"
+},
+"WGRUPCON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "在2.15.3节中描述"
+},
+"GRUPTARG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许更改由GCONPROD,GCONPRI,GCONINJE关键词输入的组控制或限制"
+},
+"VFPPROD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "生产井 VFP(垂直流动性能)表"
+},
+"VFPINJ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许输入井底压力值(BHP)的表格,此值根据注入井的FLO(油、液或气注入)和THP(井口压力)变量值来计算"
+},
+"DATES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "推进到指定日期：日 月(JAN..DEC) 年 / ，段以 / 结束",
+"snip": "DATES\n  ${1:1} '${2:JAN}' ${3:2020} /\n/"
+},
+"TSTEP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "时间步长(天)：可用 n*dt 重复，以 / 结束",
+"snip": "TSTEP\n  ${1:10}*${2:30.0} /"
+},
+"TUNING": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "时间步长与收敛控制参数(3 条记录)",
+"snip": "TUNING\n  1 ${1:30} 0.1 /\n/\n/"
+},
+"NEXTSTEP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"DRSDT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "溶解气油比最大上升速率 /"
+},
+"DRVDT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "控制未饱和气中油的蒸发变化率"
+},
+"VAPPARS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词控制油蒸发的过程"
+},
+"WPAVE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在具有井的块中指定平均压力计算的控件"
+},
+"RPTSCHED": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "SCHEDULE 段输出项开关 /",
+"snip": "RPTSCHED\n  ${1:WELLS=2 FIP=1} /"
+},
+"RPTRST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "重启/结果文件输出项：如 BASIC=2 等 /",
+"snip": "RPTRST\n  ${1:BASIC=2} /"
+},
+"WRFT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井的RFT数据输出到文件中"
+},
+"WRFTPLT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井的RFT数据输出到文件中(RFT文件将放置在包含模型计算结果的RESULTS目录中)"
+},
+"MESSAGES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"SKIP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许忽略它之后的所有数据,直到结束数据忽略的ENDSKIP关键词"
+},
+"SKIPREST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许在SCHEDULE部分中忽略所有后续关键词,直到重新启动点"
+},
+"ENDSKIP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词结束SKIP(SKIP100,SKIP300,SKIPTNAV,关键词之后忽略的数据块"
+},
+"ACTIONX": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词初始化当满足由此关键词指定的特定条件系列时进行处理的关键词一套"
+},
+"ENDACTIO": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"UDQ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许用户在SCHEDULE部分中指定任意表达式"
+},
+"UDADIMS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WELSPECL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在局部细化网格(LGR)中定义新井的技术数据(第5.5.9节)"
+},
+"COMPDATMD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "按测量深度(MD)定义井射孔连接"
+},
+"WSEGAICD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将给定的井阶段指定为多段井中自主控制流动设备(aicd)(autonomousinflowcontroldevice–AICD)(有关多段井操"
+},
+"COMPLUMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词可以将几口井的射孔组合到一个钻开中,以便同时实现事件"
+},
+"COMPORD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井射孔井段的序列"
+},
+"WPOLYMER": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在注入流中指定聚合物的浓度(聚合物驱–2.18节)"
+},
+"WSURFACT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词与示踪剂相关的相中指定注入井的表面活性剂浓度"
+},
+"WTEMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "在使用温度选项(2.31)时此关键词指定注入流体的温度"
+},
+"WSALT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于指定注入流的盐浓度为每口井在使用追踪矿化水选项BRINE时"
+},
+"WTRACER": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在水驱时与示踪剂相关的相中指定注入井的示踪剂浓度"
+},
+"GCONSUMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井组燃料/消耗气量设置"
+},
+"GCONSALE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定用于销售的气体产量值"
+},
+"GRUPINJE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词可用于指定注入井组的操作模式"
+},
+"GSATPROD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定辅助组的产量(水、油、气)以辅助组的帮助下,可以开来自不属于该模型的其他储层或区域生产和注入已知的流动"
+},
+"WELPI": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "按给定生产指数(PI)标定井连接"
+},
+"WECONX": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井经济极限(扩展项)"
+},
+"GECONX": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "井组经济极限(扩展项)"
+},
+"WELDRAW": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义生产井(一口井或井组)的最大允许压力差(压差)在计算井潜力时使用此限制(参见5.6.9节)"
+},
+"WPAVEDEP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "设置井平均压力的参考深度"
+},
+"LIFTOPT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "气举优化全局设置"
+},
+"WLIFTOPT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井的气举优化参数–2.15.10"
+},
+"GLIFTOPT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定气举的组气体流量的限制–2.15.10"
+},
+"WELPRI": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "在使用指定优先级选项–2.15.14时,此关键词指定生产井的优先级"
+},
+"TUNINGDP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"VFPTABL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定人工气举值(ALQ)的VFP表插值方法"
+},
+"ACTION": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "条件触发动作块:满足条件时执行内含关键字"
+},
+"ACTIONG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词初始化当满足井组的特定条件时进行处理的关键词一套"
+},
+"ACTIONR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词初始化当满足区域的特定条件时进行处理的关键词一套"
+},
+"ACTIONS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"ACTIONW": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词初始化当满足井的特定条件时进行处理的关键词一套"
+},
+"AITS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"AITSOFF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"APILIM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "在使用E1/E3模拟器API追踪选项时,此关键词用于控制计算"
+},
+"AQUCWFAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"BCPROP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"BOUNDARY": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"BRANPROP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义扩展管网的分支(扩展管网由NETWORK关键词指定)"
+},
+"CALTRAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词指定示踪剂,其浓度表示气体的燃烧比热(即气体燃烧过程中放出的能量)"
+},
+"CECON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义生产井射孔的经济限制"
+},
+"CECONT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"COMPDATX": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"COMPFLSH": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"COMPIMB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "数7)中指定的表号应用于排水和渗吸过程"
+},
+"COMPINJK": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词可以包含以/结尾的任意数据行数"
+},
+"COMPLMPL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许将几个井射孔组合到一个钻开中,以便同时实现事件(对于局部网格(LGR)中的井(5.5.9节))"
+},
+"COMPOFF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在管网中禁用由NETCOMPA指定的所有自动压缩机,除了永久打开的压缩机除外(NETCOMPA关键词中PERM第9个参数)"
+},
+"COMPRIV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"COMPRP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义用于缩放井射孔井段饱和度的数据(井射孔必须由COMPDAT关键词指定)"
+},
+"COMPRPL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"COMPSEGL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义位于局部细化网格LGR区域中的多段井的钻开结构(第2.17节)"
+},
+"COMPTRAJ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"COMPVE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"COMPVEL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"CPIFACT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"CPIFACTL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"CSKIN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词重新定义给定射孔的表皮系数值"
+},
+"DCQDEFN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词确定在GASYEAR,GASPERIO或GDCQ(请参见13.21.261)关键词中指定的日产量是否对应于能量或气产量"
+},
+"DELAYACT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井的延迟操作"
+},
+"DIFFMMF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词只能用于双孔隙度选项(DUALPORO关键词和双孔隙度部分)的模型中,这些模型中应该使用分子扩散选项(DIFFUSE关键词)或煤层甲烷选项(C"
+},
+"DIMPES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"DIMPLICT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"DRILPRI": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词对于具有优先级的钻井队列定义默认优先级公式–2.15.15节"
+},
+"DRSDTCON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"DRSDTR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词对于在PVTNUM关键词中给定区域限制油中含气量的最大增加速度"
+},
+"DRVDTR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词对于在PVTNUM关键词中给定区域限制气体中油溶性的最大增加速度(METRIC:sm3/sm3/day,FIELD:stb/Mscf/day,"
+},
+"DUMPCUPL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"DYNAMICR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"ENDDYN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"ENDFIN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词完成笛卡尔局部网格细化的数据(LGR)–5.5.9节"
+},
+"EPSDBGS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"EPSDEBUG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"EXCAVATE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"EXIT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"FBHPDEF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "数据应以斜线符号/结尾"
+},
+"FILEUNIT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GASBEGIN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定数据输入的开始,用于指定合同期间内井操作和报告的年度时间表"
+},
+"GASEND": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词应该在GASBEGIN关键词之后完成数据输入"
+},
+"GASFCOMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在使用标准网络选项时指定压缩器"
+},
+"GASFDECR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "它在气田建模时,在计算第二遍中,指定产地生产的合同气体产量的递减值"
+},
+"GASFDELC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许确定气田开发的生产率(合同日产量(DCQ)；气田模型节)"
+},
+"GASFTARG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "它在气田建模时,指定在计算第二遍时产地应该生产月份的气体产量值"
+},
+"GASMONTH": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定月份,在指定年度时间表时在这月期间内将执行井操作并记录报告"
+},
+"GASPERIO": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定合同期间(在指定的期间数内继续模拟)"
+},
+"GASYEAR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定合同期间(在指定的年数内继续模拟)"
+},
+"GCALECON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GCONCAL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GCONENG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GCONPRI": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "在使用指定优先级选项–2.15.14时,此关键词指定井组产量的限制"
+},
+"GCONTOL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词可以重新定义前面指定的NUPCOL值"
+},
+"GCUTBACK": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井组产量的减少条件"
+},
+"GCUTBACT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GDCQ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词为每个合同组指定初始DCQ(DailyContractedQuantity–每日合同产量)这关键词在气田建模时使用–2.15.9节"
+},
+"GDCQECON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词为合同组指定DCQ的最小经济值"
+},
+"GDRILPOT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定用于开始钻井的最小组潜在产量"
+},
+"GECONT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GEFAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义井组的生产时率"
+},
+"GLIFTLIM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定人工气举的最大组生产率–2.15.10"
+},
+"GNETDP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义动态改变固定压力的参数"
+},
+"GNETINJE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "在E3模型中,对于生产和注入管网必须使用单一管网类型"
+},
+"GNETPUMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在标准管网中定义压缩机(或泵)的自动开关–2.15.11"
+},
+"GPMAINT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井组的数据,以便在流体区域(FIP区域)(E1)或保持压力区域(E3,区域由PMANUM关键词指定)中在一定水平保持压力"
+},
+"GPTABLE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于指定煤气装置的输出系数表"
+},
+"GRADGRUP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GRADRESV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GRADRFT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GRADWELL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GRDREACH": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GRUPMAST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "指定任意数据行数量,每行以/字符结束"
+},
+"GRUPRIG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将钻井和维修装置按组分配"
+},
+"GRUPSLAV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "当使用联合模型计算选项时,此关键词在从属模型中指定从属组"
+},
+"GSATINJE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定辅助组的注入(水、油、气)"
+},
+"GSEPCOND": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将每个分离器与井组相匹配"
+},
+"GSSCPTST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GSWINGF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定气田模型的使用–2.15.9节"
+},
+"GTADD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许将控制参数的值或井组(生产/注入)限制增加(或减少)给定的值"
+},
+"GTMULT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词可以包含任意数据行数"
+},
+"GUIDECAL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GUIDERAT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在组控制时指定计算井指导产量的公式(GCONPROD关键词)"
+},
+"GUPFREQ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"GWRTWCV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"HMWPIMLT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"LGRFREE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"LGRLOCK": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"LGROFF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词禁用局部网格细化"
+},
+"LGRON": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词激活局部网格细化"
+},
+"LINCOM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许指定系数为油、水和气的线性组合"
+},
+"MATCORR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词指定用于优化材料平衡的参数"
+},
+"MESSOPTS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"MULSGGD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"MULSGGDV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"MULTSIG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "下可以使用此关键词。西格玛因子将乘以MULTSIG关键词指定的乘数"
+},
+"MULTSIGV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "下可以使用此关键词。西格玛因子将乘以MULTSIGV关键词指定的乘数"
+},
+"MULT_XYZ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"NCONSUMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定扩展管网(NETWORK关键词)节点中消耗气体流量,并将流量分配给组(GRUPTREE关键词)"
+},
+"NEFAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"NETCOMPA": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在扩展管网中定义自动压缩机(或泵)(扩展管网由NETWORK关键词指定)"
+},
+"NEXT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"NEXTSTPL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"NNEWTF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"NOHMD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"NOHMO": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"OUTSOL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词重复RPTRST关键词"
+},
+"PICOND": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词控制广义伪压力的计算(generalizedpseudo-pressure–GPP),以建模冷凝水沉淀对生产井射孔中流体迁移率值的影响"
+},
+"PIMULTAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定PI乘数表,根据最大达到的充水量缩放井的射孔井段系数需要使用PIMTDIMS关键词指定表格的尺度"
+},
+"PLYDHFLF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定聚合物由于温度影响的分解的半衰期"
+},
+"PLYROCKM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词修改以前由PLYROCK关键词指定的岩石的属性以进行聚合物驱建模(参见2.18.聚合物驱替一节),碱+表面活性剂+聚合物同时驱在ASP(Alk"
+},
+"PLYSHLOG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "◦在关键词后面的行中:1.聚合物参考浓度(METRIC:kg/sm3,FIELD:lb/stb,LAB:g/scc);2.参考盐度(METRIC:kg"
+},
+"PLYVISCS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "13.7.7)才可以使用此关键词"
+},
+"PLYVISCT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"PLYVSCST": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"PRIORITY": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词在使用按优先级打开井的组控制时指定分配井优先级的公式–2.15.14,GCONPRI关键词"
+},
+"PRORDER": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定操作顺序,此操作顺序要执行如果组不能供应在GCONPROD中指定的值"
+},
+"PYACTION": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"QDRILL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将井安排顺序钻井队列中"
+},
+"RAINFALL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RCMASTS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"REACHES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"READDATA": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RIVDEBUG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RIVERSYS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RIVRPROP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RIVSALT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RIVTRACE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RPTHMG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"RPTHMW": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"SAVE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"SCDATAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于指定表格,这表格定义井每个射孔生产率乘数的降低系数作为当前固体沉积物量每单位射孔井段长度的函数"
+},
+"SCDETAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"SCDPTAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定通过井射孔每水流单位的固体沉积物的总积累速度对水中海水浓度的依赖性表格"
+},
+"SCDPTRAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定示踪剂的名称,这示踪剂的浓度反映在流入井总水流中海水的份额(由于海水注入模拟固体沉积物的沉淀节–2.30.污垢沉积物模型)"
+},
+"SEPVALS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于指定分离器的初始条件(第一次使用该关键词时),并在计算过程中更改分离器的条件(后续使用该单词时)"
+},
+"SIMULATE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"SLAVES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "当使用联合模型计算选项时,此关键词指定从属模型模拟的开始"
+},
+"SOURCE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"SWINGFAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定气田模型的使用–2.15.9节"
+},
+"TIGHTEN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"TIGHTENP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"TIME": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词表示井数据发生变化的时刻"
+},
+"TUNINGH": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"TUNINGL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"TUNINGS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"UDT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许用户在SCHEDULE部分中指定用于搜索的任意表格"
+},
+"USECUPL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"VFPCHK": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定BHP阈值(METRIC:bara,FIELD:psia,LAB:atma),用于检查VFP表的内部符合"
+},
+"VISDATES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WAITBAL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WALKALIN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定注入井的水中碱浓度"
+},
+"WALQCALC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WAPI": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WBHGLR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词的工作与WCUTBACK和WECON关键词同样地实现"
+},
+"WBOREVOL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WCALCVAL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WCONINJ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "词。此关键词可以指定为作为注入井运行的井或井列表"
+},
+"WCONINJP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义注入井,这口注入井的注入体积取决于围绕其井的生产量(在地层条件下)"
+},
+"WCUTBACK": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井减产量(采井和注入井)的条件"
+},
+"WCUTBACT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WCYCLE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词可用于指定井的循环操作模式"
+},
+"WDFAC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定井的D因子(依赖于气体的表皮系数流动,"
+},
+"WDFACCOR": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定D因子的相关(与气体表皮因子流动相关)"
+},
+"WDRILPRI": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将井安排具有优先级的钻井队列中,并指定优先级–2.15.15节"
+},
+"WDRILRES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词防止钻两口井在一个网格块中"
+},
+"WDRILTIM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定用于钻井花费的时间"
+},
+"WECONCMF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词对用于生产井指定组分摩尔分数的经济限制"
+},
+"WECONINJ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义注入井的经济限制"
+},
+"WECONT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WELCNTL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词允许更改控制类型和井的限制(目标)值,而不需要指定WCONPROD和WCONINJE控制关键词所需的所有其他值"
+},
+"WELDEBUG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WELEVNT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WELLSTRE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词可用于指定注入流体(油或气)流动的成分"
+},
+"WELMOVEL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WELOPENL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在局部网格细化(LGR-5.5.9)中关闭或重新打开井的射孔"
+},
+"WELSOMIN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定网格块中最小油饱和度值,在该值下处于AUTO模式的井射孔井段将自动打开(WCONPROD,"
+},
+"WELTRAJ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WFOAM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在注入流体中指定泡沫的浓度"
+},
+"WFRICSEG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WFRICSGL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WFRICTN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定具有摩擦的井"
+},
+"WFRICTNL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在在局部网格(LGR)中指定具有摩擦的井"
+},
+"WGASPROD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于将几个生产井表明为这样的产气井,当出售气体产量低于最低限值时,它们从钻井队列中打开优先级高于其他井(GCONSALE关键词)"
+},
+"WGORPEN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词根据前几个月的气体系数(GOR)指定井油产量的目标值(限值)"
+},
+"WHEDREFD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WHISTCTL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词对于所有以历史拟合模式(HistoryMatching)运行的井指定控制参数(智能历史拟合)(WCONHIST–在历史拟合模式下生产井和在历史"
+},
+"WHTEMP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定用于计算生产井井口温度(THT)的数据"
+},
+"WINJCLN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WINJDAM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WINJFCNC": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WINJMULT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定依赖于压力注入井注入乘数"
+},
+"WLIFT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定用于自动换管,转换井口压力限制或气举的选项切换操作在如下情况下将执行:◦井产量低于参数2中指定的值,◦含水量超过参数7中指定的值,◦气液比"
+},
+"WLIMTOL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定经济限值的误差系数"
+},
+"WLISTARG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WLISTNAM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WMICP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WNETCTRL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WNETDP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词仅当使用NETWORK(2.15.12)选项时才需要使用"
+},
+"WORKLIM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定用于自动井修复花费的时间days"
+},
+"WORKTHP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词定义井的修复程序,该井在最大井口压力THP值以减少其含水量不能生产"
+},
+"WPIMULTL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在井近似时对于位于局部网格(5.5.9)中的井允许将射孔井段的传导系数乘以指定的数字–2.15.1节"
+},
+"WPLUG": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在违反经济控制的情况下指定执行自动固井的固井间隔(由CECON(请参见13.21.119),GCONPRI(请参见13.21.129),GCO"
+},
+"WPMITAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WPOLYRED": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WREGROUP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词可以指定以根据井含水量值、油产量或其他参数来自动重新排列井"
+},
+"WSCCLEAN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词在井清洁工作后考虑到井射孔周围固体沉积物量的减少"
+},
+"WSCCLENL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词在井清洁工作后考虑到井射孔周围固体沉积物量的减少"
+},
+"WSCTAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于将固体沉积物表格(SCDPTAB关键词)及其影响表(SCDATAB关键词)分配给各个井"
+},
+"WSEED": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WSEGDFIN": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WSEGDFMD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WSEGDFPA": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词用于改变多段井中位移流模型的参数值"
+},
+"WSEGEXSS": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词添加或移除多段井段的流体用于多段井的关键词，"
+},
+"WSEGFLIM": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词把多段井段指定为流动限制阀"
+},
+"WSEGFMOD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定多相流模型以计算多段井各段的压力损失"
+},
+"WSEGHEAT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词允许通过相关的射孔井段确定多段井段与网格块之间、井段与井段之间或井段与恒温器之间的热传递"
+},
+"WSEGINIT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词根据多段井的阶段指定初始条件"
+},
+"WSEGITER": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词在使用多段井计算时指定迭代过程的参数"
+},
+"WSEGLABY": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词定义多段井的段(2.17节),用于建模迷宫式流入控制装置"
+},
+"WSEGLINK": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "如果在段之间指定了连接,则指定的阶段节点中变量值是相同的(对于E1格式的模型,阶段中的压力和阶段中相的分数;对于E3格式的模型,阶段中的压力和摩尔密度"
+},
+"WSEGMULT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "可以指定以/结尾任意数据行数量"
+},
+"WSEGPROP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WSEGPULL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将多段井段指定为井底水分离器的强制进料泵"
+},
+"WSEGSEP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词将多段井段指定为井底分离器"
+},
+"WSEGSOLV": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WSEGTABL": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "每个井的数据必须/符号被结尾"
+},
+"WSKPTAB": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WSOLVENT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "当模拟溶剂注入(2.21)时此关键词用于在每口注入气井注入流中指定溶剂浓度"
+},
+"WSPECIES": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WTADD": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词可用于将井的控制参数或限制增加(或减少)给定的值"
+},
+"WTEMPQ": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WTHPMAX": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"WTMULT": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "该关键词通过将乘数应用于初始值来修改井控制"
+},
+"WVFPDP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定校正压力值的值"
+},
+"WVFPEXP": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词指定位于VFP-曲线稳定部分上井的可选关闭"
+},
+"WWPAVE": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "此关键词类似于WPAVE关键词,但它允许为不同井指定不同的压力平均化的类型"
+},
+"ZIPP2OFF": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": ""
+},
+"ZIPPY2": {
+"label": "井 & 生产控制",
+"scope": "entity.name.function.well.tnav",
+"desc": "关键词指定E1/E3迭代过程的参数"
+},
+"FOPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FLPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FVPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FOPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FLPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FVPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWCT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGOR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWGR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FOE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FOEW": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FPRP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWIR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGIR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWIT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGIT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FOIP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGIP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWIP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGIPG": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGIPL": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FRPV": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FOPV": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WOPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WGPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WWPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WLPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WOPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WWPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WGPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WBHP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WTHP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WWCT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WGOR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WWIR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WGIR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WWIT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WGIT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WPI": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WMCTL": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WOPRH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WWPRH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WGPRH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WWCTH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WGORH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WBHPH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WTHPH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GOPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GGPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GWPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GWCT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GOPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GWIR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"COPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CWPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CGPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CWCT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ROIP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RWIP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RGIP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BOSAT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BWSAT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BGSAT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BPRES": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"TCPU": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"TIMESTEP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ELAPSED": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NEWTON": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"MLINEARS": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"PERFORMA": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RUNSUM": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ALL": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FMWPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FMWIN": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"SEPARATE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "此关键词激活带有制表符作为分隔符的RSM文件导出选项"
+},
+"FGSR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWPI": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FOPRH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGPRH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWPRH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FOPTH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FWPTH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FGPTH": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FMWPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FMWIT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FAQR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FAQT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ROPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RWPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RGPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ROPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RWPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RGPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RRPV": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RHPV": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BOKR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BWKR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BGKR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BDENO": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BDENW": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BDENG": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BVOIL": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BVWAT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BVGAS": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BRS": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BRV": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WBP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WBP4": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WBP5": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WBP9": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WPIO": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WPIG": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WPIW": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WVPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WVIR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WSTAT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"COPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CGPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CWPT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CGOR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NLINEARS": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"MSUMLINS": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"MSUMNEWT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"AAQR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"AAQT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ANQR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ANQT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"AQUIFER_PROBE_ANALYTIC": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"AQUIFER_PROBE_ANALYTIC_NAMED": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"AQUIFER_PROBE_NUMERIC": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BLOCK_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BLOCK_PROBE300": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"BLOCK_PROBE900": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"COLUMNS": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CONNECTION_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CONNECTION_PROBE_OPM": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"CPR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"DATE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "该关键词设置井数据发生变化的日期和确切时间"
+},
+"DEBUG_": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"ENDINC": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"EXCEL": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "此关键词激活带有制表符作为分隔符的RSM文件导出选项"
+},
+"EXTRAPMS": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "在新行上关键词后指定一个整数,该整数定义日志文件中PVT/VFP表外推的警告消息类型(参见关于负压缩和负粘度的消息意是什么意思？和VFPPROD和VF"
+},
+"FIELD_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FIELD_PROBE_OPM": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FMWSET": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"FORMFEED": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GMWSET": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GROUP_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"GROUP_PROBE_OPM": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"LOCAL_BLOCK_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"LOCAL_CONNECTION_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"LOCAL_WELL_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"MESSAGE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"MSUM_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NARROW": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NETWORK_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NMESSAGE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NOMONITO": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NOSUMLGR": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"NOWARN": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"OFM": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "此关键词激活导出文本OFM-文件的选项"
+},
+"PERFORMANCE_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"PYINPUT": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"REGION2REGION_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"REGION2REGION_PROBE_E300": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"REGION_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"REGION_PROBE_OPM": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RPTONLY": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"RPTONLYO": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "此关键词后不需要指定其他参数"
+},
+"RPTSMRY": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"SEGMENT_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"SKIP100": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "此关键词允许忽略它之后的所有数据,直到结束忽略数据的ENDSKIP关键词,在tNavigator中打开模型作为E1模型时"
+},
+"SKIP300": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": "此关键词允许忽略它之后的所有数据,直到结束忽略数据的ENDSKIP关键词,在tNavigator中打开模型作为E3模型时"
+},
+"SUMTHIN": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WARN": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WELL_COMPLETION_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WELL_PROBE": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WELL_PROBE_COMP": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"WELL_PROBE_OPM": {
+"label": "SUMMARY 输出向量",
+"scope": "support.function.summary.tnav",
+"desc": ""
+},
+"EQUIL": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "平衡初始化：基准深度 基准压力 OWC深度 Pcow GOC深度 Pcog ... /",
+"snip": "EQUIL\n  ${1:datumDepth} ${2:datumP} ${3:OWC} 0 ${4:GOC} 0 1 0 0 /"
+},
+"PRESSURE": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "直接给定各网格初始压力，以 / 结束"
+},
+"SWAT": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "直接给定各网格初始含水饱和度 /"
+},
+"SGAS": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "直接给定各网格初始含气饱和度 /"
+},
+"SOIL": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "用于指定初始油饱和度的值SO"
+},
+"RS": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "直接给定各网格初始溶解气油比 /"
+},
+"RV": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "数据行必须以/字符结尾"
+},
+"PBUB": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "用于指定初始饱和压力值(METRIC:bara,FIELD:psia,LAB:atma)在具有初始不饱和油的储层中"
+},
+"PDEW": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "atma)。初始条件在2.3节中详细描述"
+},
+"TEMPI": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "用于在每个储层单元格中指定初始温度值(METRIC:◦C,FIELD:◦F,LAB:◦C)"
+},
+"DATUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定参考深度(METRIC:m,FIELD:ft,LAB:cm),在该深度上计算深度对比压力值(参见5.13节)"
+},
+"DATUMR": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词为每个流体区域指定参考深度(METRIC:m,FIELD:ft,LAB:cm),在该深度上计算深度对比压力值(参见5.13节)"
+},
+"AQUANCON": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "水体与网格的连接：水体号 I1 I2 J1 J2 K1 K2 面 ... /"
+},
+"AQUCT": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "Carter-Tracy 解析水体参数 /"
+},
+"AQUFETP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "Fetkovich 解析水体：编号 深度 初压 体积 压缩性 指数 ... /"
+},
+"AQUCHWAT": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定恒压力的含水层"
+},
+"AQUFLUX": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"CARFIN": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定笛卡尔局部网格细化(LGR)(5.5.9)"
+},
+"RADFIN": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词在全局网格给定块列内指定单个径向局部网格细化"
+},
+"REFINE": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定局部网格细化"
+},
+"THPRES": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "用于在平衡区域之间指定阈压"
+},
+"EQLNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "平衡分区编号数组，以 / 结束"
+},
+"PVTNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "PVT 分区编号数组，以 / 结束"
+},
+"SATNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "相渗分区编号数组，以 / 结束"
+},
+"IMBNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词用于指定相对渗透率滞后–2.8(SATOPTS关键词中的HYSTER选项)"
+},
+"FIPNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "储量统计(FIP)分区编号数组，以 / 结束"
+},
+"ROCKNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在此,对于每个网格单元格指定等于单元格所属的岩石属性区域号(分别是岩石传导对压力的关系表号)的一个数字"
+},
+"ENDNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"OPERNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在此,对于每个格网单元格输入等于该单元格所属使用算术区域号的数字"
+},
+"EQLOPTS": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定初始均衡算法的选项"
+},
+"RPTSOL": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"FIP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词允许将模型补充分区流体区域(创建与FIPNUM不同的流体区域系列)"
+},
+"FIPZON": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"MISCNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词用于指定每个网格块的混合区号–2.6.12"
+},
+"SURFNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在此,对于每个网格块输入等于该块所属的表面活性剂混合区域号的数字(在模拟表面活性剂的注入时使用,当假定在表面活性剂高浓度下水和油混合时–2.28节)"
+},
+"PLMIXNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"KRNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "当使用方向和不可逆的相对渗透率时此关键词指定每个格网单元格的饱和区域号"
+},
+"FIPFAM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"LWSLTNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"AQUCTUBE": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"AQUCHGAS": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"FIELDSEP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词用于指定产地的分离器"
+},
+"THPRESFT": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "13.1.102)关键词中必须启用THPRES阈压力值选项"
+},
+"RESTART": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词用于从上次计算步骤重新启动先前计算的模型"
+},
+"APIVD": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词在使用API追踪选项时以API度为单位指定密度对深度的依赖性(参见2.9.8)"
+},
+"AQANCONL": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "用于指定分析含水层(参见AQUFLUX,AQUFETP,AQUCT,AQUFET,与局部网格细化的单元格一起"
+},
+"AQANNC": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"AQANTRC": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词对于含水层分析模型指定初始示踪剂的浓度(AQUFET,AQUFETP,AQUCT,AQUFLUX关键词)"
+},
+"AQUALIST": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"AQUFET": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "用于指定含水层属性以及Fetkovich含水层与模型单元格的连接点"
+},
+"BC": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"DATUMRX": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定每个FIP-系列区域(由FIP关键词指定的区域,补充标准FIPNUM流体区域)的参考深度(METRIC:m,FIELD:ft,LAB:cm"
+},
+"EOSNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定每个网格块的状态方程区域号(EoS区域)"
+},
+"FIPOWG": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在此,对于每个网格单元格指定等于单元格所属的岩石属性区域号(分别是岩石传导对压力的关系表号)的一个数字"
+},
+"FIPSEP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词用于指定流体区域(FIP区域)的分离器"
+},
+"FIP_PROBE": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"GASCONC": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在模拟煤层甲烷下为每个矩阵块关键词必须附带一个指定煤中气体浓度的实数(METRIC:sm3/m3,FIELD:Mscf/ft3,LAB:scc/rcc"
+},
+"GASSATC": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在模拟煤层甲烷下为每个矩阵块关键词必须附带一个指定煤中包含气体浓度的实数(METRIC:sm3/m3,FIELD:Mscf/ft3,LAB:scc/r"
+},
+"GCVD": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"GETGLOB": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"GI": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"HBNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"HMAQUCT": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"HMAQUFET": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"HMMLCTAQ": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "词可以用来拟合模型。有关含水层模型、相应的公式和关键词的说明"
+},
+"HMMLFTAQ": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "关含水层模型、相应的公式和关键词的说明"
+},
+"HMMLTWCN": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"HMWELCON": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"HWSNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"IBLK": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"IMBNUMMF": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词对于基质-裂缝系统中的流动指定每个网格单元的饱和区号"
+},
+"IVDP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"KRNUMMF": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词对于基质-裂缝系统中的流动指定每个网格单元的饱和区号"
+},
+"LSLTWNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在此,对于每个网格块输入等于该块所属的亲水性湿润的低盐度区域号的数字指定的数数量必须等于网格块的数量"
+},
+"LSNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"LWSNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"MBLK": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"MVDP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"OILAPI": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在使用API追踪选项–2.9.8时用于以API度为单位指定初始油密度值"
+},
+"PENUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"PRVD": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "关键词。每个表格必须至少包含两行"
+},
+"RESIDNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"RPTREGS": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"RSW": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定水相中溶解的烃组分初始浓度"
+},
+"RVW": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"RVWVD": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SALT": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "对于每个网格块,此关键词必须有一个实数"
+},
+"SALTP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SALTPVD": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SALTREST": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SALTVD": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "词关键词在初始状态由EQUIL关键词指定时需要使用"
+},
+"SBIOF": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SBLK": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SCALC": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SCVD": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SFOAM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "13.1.70)关键词指定模拟泡沫选项才能使用(参见2.20节)必须指定以下参数:应指定以下参数：1.块中泡沫浓度"
+},
+"SMICR": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SOLVFRAC": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SOXYG": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SPOLY": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "必须指定等于网格块数的数字数量"
+},
+"SPOLYMW": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SSOL": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "用于指定初始溶剂饱和度值(Ssol)"
+},
+"STREQUIL": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"STRESSEQUILNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SUREA": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"SURF": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "为每个网格块关键词必须附带一个指定初始表面活性剂浓度的实数(METRIC:kg/sm3,FIELD:lb/stb,LAB:g/scc)"
+},
+"SURFWNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "在此,对于每个网格块输入等于该块所属的水润湿区域号的数字(在模拟表面活性剂的注入时使用–2.28)"
+},
+"SVDP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"TBLK": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词在每个网格块中指定初始示踪剂浓度"
+},
+"TNUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词为每个网格块指定它属于哪个示踪剂区域"
+},
+"TRKPF": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"TVDP": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": "此关键词指定深度表和在这些深度处的每个示踪剂初始浓度对于每个示踪剂区域"
+},
+"VISOPTS": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"WH2NUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"WH3NUM": {
+"label": "初始化/区域/水体",
+"scope": "support.constant.solution.tnav",
+"desc": ""
+},
+"TITLE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "模型标题(下一行文字)"
+},
+"START": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "起始日期：日 月 年 /"
+},
+"OIL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用油相"
+},
+"WATER": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用水相"
+},
+"GAS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用气相"
+},
+"DISGAS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "允许气溶于油(活油)"
+},
+"VAPOIL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "允许油溶于气(湿气)"
+},
+"FIELD": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "英制单位(ft, psi, stb/day ...)"
+},
+"METRIC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "公制单位(m, bar, m3/day, mD ...)"
+},
+"LAB": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词表示模型中将使用实验室单位制LAB"
+},
+"COMPS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "组分模型，组分数：N /"
+},
+"NCOMPS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词以E1/E3格式重新指定组分模型的碳氢化合物组分数量"
+},
+"GRIDOPTS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指定用于处理网格数据的选项"
+},
+"EQLDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "平衡区维数上限 /"
+},
+"TABDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "表维数上限：饱和度表数 PVT表数 ... /"
+},
+"WELLDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "井维数上限：最大井数 每井最大连接数 ... /"
+},
+"REGDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"AQUDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"VFPIDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "用于由VFPINJ关键词定义的注入井VFP表指定尺度"
+},
+"VFPPDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"WSEGDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"ACTDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "用于指定ACTION,ACTIONW,ACTIONG,ACTIONR关键词参数的尺度"
+},
+"NUPCOL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词在时间步骤上指定牛顿方法(非线性系统解决)的迭代次数,在该时间步骤上,将重新计算处于组控制下或具有指定的压降值限制井的指标(参见2.15.14"
+},
+"FMTIN": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"FMTOUT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"UNIFIN": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "读取统一(unified)输入文件"
+},
+"UNIFOUT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "输出统一(unified)结果文件"
+},
+"NOSIM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "只解析校验不计算(相当于 --nosim)"
+},
+"NSTACK": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "关键词指定E1/E3的迭代过程参数和时间步骤选择"
+},
+"SATOPTS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"ENDSCALE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "指示将使用相对渗透率和毛管压力的端点缩放方法"
+},
+"ROCKCOMP": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "用于指定岩石压实选项和具有不同岩石属性的最大区域数(渗透率表格取决于压力)"
+},
+"MEMORY": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "这些关键词E1/E3内存分配参数"
+},
+"MULTSAVE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MSGFILE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NOECHO": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"ECHO": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"INCLUDE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "引入外部文件：'路径/文件名' /",
+"snip": "INCLUDE\n  '${1:path/file.inc}' /"
+},
+"IMPORT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词将以二进制格式指定的网格多维数据集导入到模型中"
+},
+"GDFILE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词允许使用*.GRID,*.FGRID,*.EGRID(E1/E3)格式的外部二进制文件来指定网格几何"
+},
+"FULLIMP": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指定完全隐式解决方案选项"
+},
+"IMPES": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键此指定IMPES解决方案选项"
+},
+"FAULTDIM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "断层维数上限(RUNSPEC):最大断层数 /"
+},
+"OPTIONS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "ECLIPSE 特殊选项开关数组"
+},
+"OPTIONS3": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词激活用于读取、计算模型和保存结果的特殊选项"
+},
+"NOGGF": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NOINSPEC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NORSSPEC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PIMTDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "用于指定由PIMULTAB关键词指定的PI缩放表的尺度"
+},
+"ROCKDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "用于指定具有不同属性的外部环境(岩石)的区域数量,这些属性将用于模拟与环境的热交换"
+},
+"TRACERS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NWATREM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词从扩展管网的节点中移除水(扩展管网由NETWORK关键词指定)"
+},
+"SOLVENT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用溶剂/混相模型(RUNSPEC)"
+},
+"POLYMER": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用聚合物驱模型(RUNSPEC)"
+},
+"SURFACT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用表面活性剂模型(RUNSPEC)"
+},
+"FOAM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"THERMAL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用热采模型(RUNSPEC)"
+},
+"DUALPORO": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用双重孔隙度模型(RUNSPEC)"
+},
+"DUALPERM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "启用双重渗透率模型(RUNSPEC)"
+},
+"MULTOUT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MULTIN": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"HWELLS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词在COMPDAT关键词E1/E3中允许对井的空间方向除了Z以外使用其他方向"
+},
+"VAPWAT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MONITOR": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "该关键词设置井控制以及在超出控制值情况下要执行的操作"
+},
+"RSSPEC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"ACTPARAM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"ALKALINE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"API": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "该关键词用于API跟踪选项模型中指定轻质原油的初始体积分数,"
+},
+"AUTOREF": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"BIGMODEL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词用于开始计算E1/E3的大模型"
+},
+"BIOFILM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"BLACKOIL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词表示黑油模型的使用"
+},
+"BPARA": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"BPIDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"BRINE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指示追踪矿化水选项的使用"
+},
+"CART": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"CO2STOR": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"CO2STORE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词激活保存CO2选项"
+},
+"COAL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"DIFFUSE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"DISGASW": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"DISPDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"DYNRDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"ECLMC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"FMTHMD": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"FRAC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"FRICTION": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GASFIELD": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指定模拟气田的特殊选项–2.15.9节"
+},
+"GASWAT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词激活水气模型选项"
+},
+"GCOMPIDX": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GEOCHEM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GIMODEL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GPTDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GRAVDR": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GRAVDRB": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"GRAVDRM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词对于双孔隙度模型指定在基质和裂缝单元之间使用重力排水选项–2.32.1.2"
+},
+"H2SOL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"H2STORE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"HMDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"HYST": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"IMPLICIT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指定在模拟过程中使用完全隐式法"
+},
+"INSPEC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"LGR": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指定局部网格细化(LGR)的基本参数(5.5.9)"
+},
+"LICENSES": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指定E1/E3的许可参数"
+},
+"LIVEOIL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "该关键词允许将烃组分分离成油相和气相(参见4.7节)"
+},
+"LOAD": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"LOWSALT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MECH": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MECHSOLV": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MESSSRVC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MICP": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MINNPCOL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"MULTOUTS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词允许控制结果的记录"
+},
+"MULTREAL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NINEPOIN": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NMATRIX": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NOCASC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NOGRAV": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NOHYST": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NONNC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NRSOUT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"NUMRES": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"OCOMPIDX": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PARALLEL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PARTTRAC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PATHS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词允许由任意名称指定文件和文件夹的路径根,从而减少其长度并提高可读性"
+},
+"PEDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PETOPTS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "数据输入必须以/字符结尾"
+},
+"PINTDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"POLYMW": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PRECSALT": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PSTEADY": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"PVT_M": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"RADIAL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词表示将使用柱面坐标系"
+},
+"RIVRDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"RPTCPL": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"RPTHMD": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"RPTRUNSP": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"SAMG": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"SCDPDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词定义固体沉积物表数量和在模拟固体沉积物的沉积效果过程中缩放缺陷表数"
+},
+"SMRYDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"SOLID": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"SPIDER": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"SURFACTW": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词表示模型中将使用聚合物驱(2.18.聚合物驱替节)"
+},
+"TEMP": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "该关键词显式指定所有网格块的初始温度分布(METRIC:◦C,FIELD:◦F,LAB:◦C)"
+},
+"TRPLPORO": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"UDQDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"UDQPARAM": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "必须指定以下数据:1.(忽略)"
+},
+"UDTDIMS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词指定用于指定UDT关键词的尺度"
+},
+"UNCODHMD": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"UNIFOUTS": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "此关键词用于以UNRST/UNSMRY二进制文件保存计算结果"
+},
+"UNIFSAVE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"VE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"VISAGE": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"VISCD": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": "用NODPPM关键词取消裂纹块的渗透率乘以裂纹的孔隙度的操作.由于这个乘法用于获得裂缝的净渗透率值,在使用NODPPM的情况下,必须手动指定该值"
+},
+"WPOTCALC": {
+"label": "相态/单位/开关",
+"scope": "constant.language.units.tnav",
+"desc": ""
+},
+"DYNAMICMODEL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "tNavigator 动态模型定义块起始(黑油/组分)"
+},
+"ARITHMETIC": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "tNavigator 数组算术运算块：可对关键字数组做表达式运算"
+},
+"USERFILE": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "tNavigator 引入用户自定义文件"
+},
+"DEFINES": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "tNavigator 定义用户变量块"
+},
+"DEFINE": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"TFIL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "指定读取井轨迹数据的文件名"
+},
+"ETAB": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "指定定义井事件的表格的开头"
+},
+"EFOR": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"ORAT": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：产油量"
+},
+"WRAT": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：产水量"
+},
+"GRAT": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：产气量"
+},
+"LRAT": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：产液量"
+},
+"RESV": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：油藏体积速率"
+},
+"BHP": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：井底流压"
+},
+"THP": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：井口油压"
+},
+"VREP": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "1.生产井组的名称"
+},
+"GRUP": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "服从所属井组控制"
+},
+"RATE": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "控制模式：地面注入速率"
+},
+"OPEN": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "井/射孔状态：开"
+},
+"SHUT": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "井/射孔状态：关"
+},
+"STOP": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "井状态：停(保留连接)"
+},
+"AUTO": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "井状态：自动"
+},
+"JAN": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FEB": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"MAR": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"APR": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"MAY": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"JUN": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"JUL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"AUG": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"SEP": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"OCT": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"NOV": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"DEC": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"REPORTSCREEN": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "tNav 屏幕/日志输出控制块"
+},
+"RUNCTRL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词在求解微分方程组时用于指定迭代过程的参数–2.1"
+},
+"TNAVCTRL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "该关键词用于调整tNavigator中模型读取和计算的设置"
+},
+"AIMCTRL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "数据应以斜线符号/结尾"
+},
+"GEOMECH": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "启用地质力学耦合"
+},
+"ROCKFAIL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词指定用于整个模型的岩石破坏准则列表"
+},
+"EFFSTRES": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"RKTRMDIR": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词指定西格玛因子的乘数对压力相关表,以便在双孔隙模型中岩石压缩时改变基质-裂缝连接"
+},
+"WELLTRACK": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "tNav 井轨迹定义:一串 X Y Z MD 点"
+},
+"WFRAC": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "13.21.186)关键词"
+},
+"COMPFRAC": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "13.21.186)关键词"
+},
+"FIPFLOW": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"RPTMAPD": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"RPTRSTD": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词允许调整向磁盘写入重新启动所需的数据(即以tNavigator格式的所有属性多维数据集和线图),仅用于由用户指定的时间步骤"
+},
+"RPTGRAPHD": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"RPTMAPT": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FLOWFUNC": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词指定了流动函数的系数(渗透率以及5.8.6模型中的流量(或时间)之间的依赖关系)"
+},
+"DPNUM": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词可用于双孔隙度和单渗透率计算中(2.32.1)"
+},
+"CO2SOL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词激活在水中硫化氢H2S的溶解选项"
+},
+"H2SSOL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词激活在水中任何所选的组分溶解选项"
+},
+"HYSTER": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "相渗/毛管压力滞后(hysteresis)设置"
+},
+"TRACER": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "该关键词指示\"示踪剂数据\"部分(14.9)的开始;必须作为该部分的首个关键词"
+},
+"NETWORK": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "必须定义以下参数:1.模型中最大节点数量;2.网络模型中最大分支数;3.网络模型中由单个节点连接的最大分支数"
+},
+"GLOBAL": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"MESH": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FLOWO": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FLOWW": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FLOWG": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FLOWOZ": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FLOWWZ": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"FLOWGZ": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": ""
+},
+"CBMOPTS": {
+"label": "tNav 指令/控制助记符",
+"scope": "variable.language.directive.tnav",
+"desc": "此关键词指定甲烷模拟选项的设置"
+}
+}

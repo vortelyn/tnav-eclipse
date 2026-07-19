@@ -1,0 +1,95 @@
+{
+  "name": "tnav-eclipse",
+  "displayName": "tNavigator / ECLIPSE Deck Support",
+  "description": "Syntax highlighting, Chinese hover docs, IntelliSense completion, INCLUDE navigation and snippets for tNavigator / ECLIPSE reservoir simulation decks (.data/.inc/.grdecl).",
+  "version": "1.0.0",
+  "publisher": "vortelyn",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets"
+  ],
+  "activationEvents": [
+    "onLanguage:tnav"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "languages": [
+      {
+        "id": "tnav",
+        "aliases": [
+          "tNavigator",
+          "ECLIPSE",
+          "tnav"
+        ],
+        "extensions": [
+          ".data",
+          ".DATA",
+          ".inc",
+          ".INC",
+          ".grdecl",
+          ".GRDECL",
+          ".sch",
+          ".pvt",
+          ".vfp"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "tnav",
+        "scopeName": "source.tnav",
+        "path": "./syntaxes/tnav.tmLanguage.json"
+      }
+    ],
+    "configurationDefaults": {
+      "files.associations": {
+        "*.data": "tnav",
+        "*.DATA": "tnav",
+        "*.inc": "tnav",
+        "*.INC": "tnav",
+        "*.grdecl": "tnav",
+        "*.GRDECL": "tnav",
+        "*.sch": "tnav",
+        "*.pvt": "tnav",
+        "*.vfp": "tnav"
+      },
+      "cSpell.enableFiletypes": [
+        "!tnav"
+      ],
+      "[tnav]": {
+        "editor.wordBasedSuggestions": "off"
+      }
+    }
+  },
+  "author": {
+    "name": "vortelyn"
+  },
+  "license": "MIT",
+  "icon": "icon.png",
+  "keywords": [
+    "tNavigator",
+    "tNav",
+    "ECLIPSE",
+    "reservoir simulation",
+    "petroleum",
+    "油藏模拟",
+    "GRDECL",
+    "black oil"
+  ],
+  "galleryBanner": {
+    "color": "#16202B",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vortelyn/tnav-eclipse"
+  },
+  "bugs": {
+    "url": "https://github.com/vortelyn/tnav-eclipse/issues"
+  },
+  "homepage": "https://github.com/vortelyn/tnav-eclipse#readme"
+}
